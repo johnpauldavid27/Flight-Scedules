@@ -1,0 +1,119 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+background: #f4f6f8;
+color: #333;
+padding: 30px;
+}
+
+.section-title {
+font-size: 1.8rem;
+margin: 40px 0 20px;
+color: #003366;
+border-left: 6px solid #1e90ff;
+padding-left: 12px;
+}
+
+.flight-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+gap: 25px;
+}
+
+.flight-card {
+background: #ffffff;
+border-radius: 14px;
+overflow: hidden;
+box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.flight-card:hover {
+transform: translateY(-6px);
+box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.flight-card img {
+width: 100%;
+height: 160px;
+object-fit: cover;
+}
+
+.flight-content {
+padding: 16px 18px 20px;
+}
+
+.flight-route {
+font-size: 1.1rem;
+font-weight: 600;
+margin-bottom: 10px;
+color: #003366;
+}
+
+.flight-info {
+font-size: 0.9rem;
+line-height: 1.6;
+}
+
+.flight-info span {
+display: block;
+margin-bottom: 4px;
+}
+
+.flight-info strong {
+color: #000;
+}
+
+.flight-type {
+display: inline-block;
+margin-top: 10px;
+padding: 4px 10px;
+font-size: 0.75rem;
+font-weight: 600;
+border-radius: 20px;
+}
+
+.domestic {
+background: #e6f3ff;
+color: #1e90ff;
+}
+
+.international {
+background: #ffe6e6;
+color: #cc0000;
+}
+
+footer {
+    text-align: center;
+    font-size: 1rem;
+    padding-top: 75px;
+}
+
+.page-title {
+    font-size: 2.5rem;
+    text-align: center;
+    color: #003366;
+    margin-bottom: 8px;
+}
+
+.current-datetime {
+    text-align: center;
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 35px;
+}
+
+@media (max-width: 600px) {
+body {
+padding: 16px;
+}
+
+.section-title {
+font-size: 1.4rem;
+}
+}
